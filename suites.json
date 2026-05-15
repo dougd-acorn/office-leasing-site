@@ -1,0 +1,74 @@
+{
+  "suites": [
+    {
+      "id": "Suite101",
+      "label": "Suite 101",
+      "status": "available",
+      "sqft": 1850,
+      "rate": "$2,775/mo",
+      "description": "Corner suite with abundant natural light. Open plan with a reception area and two private offices. Ideal for a small professional firm.",
+      "photo": "images/suite101.jpg",
+      "svgPoints": "60,60 380,60 380,330 60,330"
+    },
+    {
+      "id": "Suite102",
+      "label": "Suite 102",
+      "status": "occupied",
+      "sqft": 1960,
+      "rate": null,
+      "description": null,
+      "photo": null,
+      "svgPoints": "380,60 720,60 720,330 380,330"
+    },
+    {
+      "id": "Suite103",
+      "label": "Suite 103",
+      "status": "occupied",
+      "sqft": 2430,
+      "rate": null,
+      "description": null,
+      "photo": null,
+      "svgPoints": "720,60 1140,60 1140,330 720,330"
+    },
+    {
+      "id": "Suite104",
+      "label": "Suite 104",
+      "status": "available",
+      "sqft": 2250,
+      "rate": "$3,375/mo",
+      "description": "Spacious open-plan suite with large windows and a private conference room. Perfect for a growing team that needs room to expand.",
+      "photo": "images/suite104.jpg",
+      "svgPoints": "60,470 450,470 450,740 60,740"
+    },
+    {
+      "id": "Suite105",
+      "label": "Suite 105",
+      "status": "occupied",
+      "sqft": 1560,
+      "rate": null,
+      "description": null,
+      "photo": null,
+      "svgPoints": "450,470 720,470 720,740 450,740"
+    },
+    {
+      "id": "Suite106",
+      "label": "Suite 106",
+      "status": "occupied",
+      "sqft": 865,
+      "rate": null,
+      "description": null,
+      "photo": null,
+      "svgPoints": "720,470 870,470 870,740 720,740"
+    },
+    {
+      "id": "Suite107",
+      "label": "Suite 107",
+      "status": "available",
+      "sqft": 1560,
+      "rate": "$2,340/mo",
+      "description": "Efficient layout with an open work area and one private office. Move-in ready with freshly painted walls and updated flooring.",
+      "photo": "images/suite107.jpg",
+      "svgPoints": "870,470 1140,470 1140,740 870,740"
+    }
+  ]
+}

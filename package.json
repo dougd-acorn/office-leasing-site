@@ -1,0 +1,12 @@
+{
+  "name": "office-leasing-site",
+  "version": "1.0.0",
+  "description": "Interactive office leasing website — New Branch Real Estate Advisors",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
